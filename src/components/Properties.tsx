@@ -42,8 +42,8 @@ const Properties = () => {
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
-          {properties.map((p) => (
-            <div key={p.title} className="group cursor-pointer">
+          {properties.map((p, idx) => (
+            <div key={p.title} className="group cursor-pointer animate-fade-in-up" style={{ animationDelay: `${idx * 0.1}s` }}>
               <div className="overflow-hidden rounded-sm">
                 <img
                   src={p.image}
@@ -55,7 +55,7 @@ const Properties = () => {
                 />
               </div>
               <div className="mt-4">
-                <h3 className="font-display text-lg font-medium text-foreground">
+                <h3 className="font-display text-lg font-medium text-foreground group-hover:text-primary transition-colors">
                   {p.title}
                 </h3>
                 <div className="flex items-center gap-1 mt-1 text-muted-foreground">
@@ -63,7 +63,7 @@ const Properties = () => {
                   <span className="font-body text-sm">{p.location}</span>
                 </div>
                 <div className="flex items-center justify-between mt-3">
-                  <span className="font-display text-lg font-semibold text-primary">
+                  <span className="font-display text-lg font-semibold text-primary group-hover:scale-110 transform transition-transform">
                     {p.price}
                   </span>
                   <span className="font-body text-xs text-muted-foreground">

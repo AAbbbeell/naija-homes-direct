@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Naija Homes Direct
 
-TODO: Document your project here
+Real estate listing frontend built with React, Vite, TypeScript, and Tailwind CSS.

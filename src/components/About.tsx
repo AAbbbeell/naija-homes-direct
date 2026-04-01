@@ -10,7 +10,7 @@ const About = () => {
   return (
     <section id="about" className="py-24 md:py-32 bg-card">
       <div className="container mx-auto px-6">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl animate-fade-in-up">
           <p className="font-body text-sm tracking-[0.25em] uppercase text-muted-foreground mb-3">
             About Us
           </p>
@@ -25,9 +25,9 @@ const About = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
-          {values.map((v) => (
-            <div key={v.title} className="flex flex-col gap-3">
-              <v.icon size={28} className="text-primary" strokeWidth={1.5} />
+          {values.map((v, idx) => (
+            <div key={v.title} className="flex flex-col gap-3 animate-fade-in-up hover:scale-105 transform transition-transform duration-300" style={{ animationDelay: `${idx * 0.1}s` }}>
+              <v.icon size={28} className="text-primary group-hover:scale-110 transition-transform" strokeWidth={1.5} />
               <h3 className="font-display text-xl font-medium text-foreground">{v.title}</h3>
               <p className="font-body text-sm text-muted-foreground leading-relaxed">{v.desc}</p>
             </div>
